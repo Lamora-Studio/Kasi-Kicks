@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KASI KICKS | Step Different 👟</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
+body{background:#0a0a0a;color:#fff;overflow-x:hidden}
+a{text-decoration:none;color:inherit}
+nav{position:fixed;top:0;width:100%;display:flex;justify-content:space-between;align-items:center;padding:18px 5%;background:rgba(0,0,0,.85);backdrop-filter:blur(10px);z-index:100}
+.logo{font-family:'Bebas Neue';font-size:32px;letter-spacing:2px}
+.logo span{color:#ffea00}
+nav ul{display:flex;gap:25px;list-style:none;font-weight:600;font-size:14px}
+nav ul li{cursor:pointer}
+nav ul li:hover{color:#ffea00}
+.btn{background:#ffea00;color:#000;padding:12px 22px;border-radius:30px;font-weight:800;border:none;cursor:pointer}
+.btn:hover{background:#fff;transform:scale(1.05)}
+.page{display:none;padding:120px 5% 60px;min-height:100vh}
+.page.active{display:block;animation:fade .5s}
+@keyframes fade{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+.hero{display:flex;flex-wrap:wrap;align-items:center;gap:40px}
+.hero-text{flex:1;min-width:280px}
+.hero-text h1{font-family:'Bebas Neue';font-size:78px;line-height:.9}
+.hero-text h1 span{color:#ffea00;font-size:92px}
+.hero-text p{color:#bbb;margin:18px 0;font-size:16px}
+.hero-img{flex:1;min-width:280px;text-align:center}
+.hero-img img{width:100%;max-width:520px;border-radius:25px;transform:rotate(-3deg);box-shadow:0 20px 60px rgba(255,234,0,.25);border:3px solid #ffea00}
+.badge{background:#ffea00;color:#000;display:inline-block;padding:6px 14px;border-radius:20px;font-weight:800;font-size:12px;letter-spacing:1px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px;margin-top:30px}
+.card{background:#151515;border-radius:20px;overflow:hidden;border:1px solid #222;transition:.3s}
+.card:hover{transform:translateY(-8px);border-color:#ffea00}
+.card img{width:100%;height:220px;object-fit:cover}
+.card-body{padding:18px}
+.card-body h3{font-size:18px}
+.price{color:#ffea00;font-weight:800;font-size:20px;margin:8px 0}
+.tag{font-size:11px;background:#ffea00;color:#000;padding:4px 8px;border-radius:10px;font-weight:800}
+.drop-banner{background:linear-gradient(135deg,#ffea00,#ff6b00);color:#000;border-radius:25px;padding:35px;text-align:center;margin-top:20px}
+.drop-banner h2{font-family:'Bebas Neue';font-size:48px}
+.section-title{font-family:'Bebas Neue';font-size:52px;letter-spacing:1px}
+.section-title span{color:#ffea00}
+input,textarea{width:100%;padding:14px;border-radius:12px;border:1px solid #333;background:#151515;color:#fff;margin-bottom:12px}
+footer{text-align:center;padding:30px;color:#888;font-size:13px;border-top:1px solid #222}
+@media(max-width:600px){.hero-text h1{font-size:58px}.hero-text h1 span{font-size:68px}}
+</style>
+</head>
+<body>
+
+<nav>
+<div class="logo">KASI<span>KICKS</span> 👟</div>
+<ul>
+<li onclick="show('home')">HOME</li>
+<li onclick="show('shop')">SHOP</li>
+<li onclick="show('drops')">NEW DROPS</li>
+<li onclick="show('about')">ABOUT</li>
+<li onclick="show('contact')">CONTACT</li>
+</ul>
+<button class="btn" onclick="show('shop')">SHOP NOW</button>
+</nav>
+
+<!-- HOME -->
+<div id="home" class="page active">
+<div class="hero">
+<div class="hero-text">
+<span class="badge">🔥 NEW IN KASI • FREE DELIVERY OVER R1000</span>
+<h1>STEP<br><span>DIFFERENT.</span><br>WALK LOUD.</h1>
+<p>The hottest sneakers in the township. Originals only. No fakes. No stories. From Joburg to Soweto, we deliver heat to your door.</p>
+<button class="btn" onclick="show('shop')">🔥 SHOP THE DROP →</button>
+<button class="btn" style="background:#fff;margin-left:10px" onclick="show('drops')">VIEW NEW DROPS</button>
+<p style="margin-top:18px">⭐⭐⭐⭐⭐ <b>4.9 / 5</b> — 2,300+ happy customers</p>
+</div>
+<div class="hero-img">
+<img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=900&q=80" alt="Red Nike">
+<p style="margin-top:10px;color:#ffea00;font-weight:800">NIKE AIR FORCE 1 'KASI RED' — R1,899</p>
+</div>
+</div>
+
+<h2 class="section-title" style="margin-top:50px">TRENDING <span>NOW</span></h2>
+<div class="grid">
+<div class="card"><img src="https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=800&q=80"><div class="card-body"><span class="tag">BEST SELLER</span><h3>Jordan 1 Retro High</h3><div class="price">R2,499 <s style="color:#888;font-size:14px">R2,999</s></div><button class="btn" onclick="show('shop')">BUY NOW</button></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?w=800&q=80"><div class="card-body"><span class="tag">NEW</span><h3>New Balance 550 White</h3><div class="price">R1,799</div><button class="btn" onclick="show('shop')">BUY NOW</button></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=800&q=80"><div class="card-body"><span class="tag">LIMITED</span><h3>Adidas Samba OG</h3><div class="price">R1,999</div><button class="btn" onclick="show('shop')">BUY NOW</button></div></div>
+</div>
+</div>
+
+<!-- SHOP -->
+<div id="shop" class="page">
+<h2 class="section-title">SHOP <span>ALL KICKS</span></h2>
+<p style="color:#bbb">All original. All sizes 6 - 12. Cash on delivery available in Joburg.</p>
+<div class="grid">
+<div class="card"><img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800&q=80"><div class="card-body"><h3>Nike Air Force 1 Red</h3><div class="price">R1,899</div><button class="btn" onclick="order('Nike Air Force 1 Red - R1899')">ORDER ON WHATSAPP</button></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=800&q=80"><div class="card-body"><h3>Jordan 1 Retro</h3><div class="price">R2,499</div><button class="btn" onclick="order('Jordan 1 Retro - R2499')">ORDER ON WHATSAPP</button></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?w=800&q=80"><div class="card-body"><h3>New Balance 550</h3><div class="price">R1,799</div><button class="btn" onclick="order('New Balance 550 - R1799')">ORDER ON WHATSAPP</button></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=800&q=80"><div class="card-body"><h3>Adidas Samba OG</h3><div class="price">R1,999</div><button class="btn" onclick="order('Adidas Samba - R1999')">ORDER ON WHATSAPP</button></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1560769629-975ec94e6a86?w=800&q=80"><div class="card-body"><h3>Nike Dunk Low Panda</h3><div class="price">R2,199</div><button class="btn" onclick="order('Nike Dunk Panda - R2199')">ORDER ON WHATSAPP</button></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=800&q=80"><div class="card-body"><h3>Nike Air Max 90</h3><div class="price">R2,099</div><button class="btn" onclick="order('Nike Air Max 90 - R2099')">ORDER ON WHATSAPP</button></div></div>
+</div>
+</div>
+
+<!-- DROPS -->
+<div id="drops" class="page">
+<div class="drop-banner"><h2>🔥 NEXT DROP: FRIDAY 8PM 🔥</h2><p style="font-weight:700">Only 50 pairs. First come, first served. Join the WhatsApp list to get early access.</p><br><button class="btn" style="background:#000;color:#ffea00" onclick="show('contact')">JOIN WHATSAPP LIST</button></div>
+<h2 class="section-title" style="margin-top:30px">LIMITED <span>DROPS</span></h2>
+<div class="grid">
+<div class="card"><img src="https://images.unsplash.com/photo-1552346154-21d32810aba3?w=800&q=80"><div class="card-body"><h3>Jordan 4 Black Cat</h3><div class="price">R3,499 — ONLY 12 LEFT</div><button class="btn" onclick="order('Jordan 4 Black Cat')">RESERVE NOW</button></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1549298916-b41d501d3772?w=800&q=80"><div class="card-body"><h3>Nike Air Jordan 1 Low</h3><div class="price">R2,299 — ONLY 8 LEFT</div><button class="btn" onclick="order('Jordan 1 Low')">RESERVE NOW</button></div></div>
+</div>
+</div>
+
+<!-- ABOUT -->
+<div id="about" class="page">
+<h2 class="section-title">FROM THE KASI, <span>FOR THE KASI</span></h2>
+<p style="color:#bbb;line-height:1.8;max-width:700px;margin-top:15px">Kasi Kicks started in 2023 with one pair of sneakers and a dream. Now we supply the freshest kicks in Gauteng — 100% original, fair prices, and delivery to your door. We don't sell fakes. We sell confidence.<br><br>📍 12 Vilakazi Street, Soweto<br>🚚 Same-day delivery in Joburg & Soweto<br>💯 7-day return if size doesn't fit</p>
+<img src="https://images.unsplash.com/photo-1556906781-9a412961c28c?w=1000&q=80" style="width:100%;max-width:700px;border-radius:20px;margin-top:20px">
+</div>
+
+<!-- CONTACT -->
+<div id="contact" class="page">
+<h2 class="section-title">ORDER <span>NOW</span></h2>
+<p style="color:#bbb">Fill this in and we reply on WhatsApp in 5 minutes.</p>
+<div style="max-width:500px;margin-top:20px">
+<input id="name" placeholder="Your Name">
+<input id="size" placeholder="Shoe Size (e.g. UK 8)">
+<textarea id="msg" rows="4" placeholder="Which shoe do you want?"></textarea>
+<button class="btn" style="width:100%" onclick="sendWA()">SEND ON WHATSAPP 💬</button>
+<p style="text-align:center;margin-top:15px;color:#bbb">Or WhatsApp us directly: <b style="color:#ffea00">071 123 4567</b><br>Instagram: @kasikicks_za | TikTok: @kasikicks</p>
+</div>
+</div>
+
+<footer>© 2026 Kasi Kicks | Website by <b style="color:#ffea00">Lamora Studio</b> | Step Different 👟</footer>
+
+<script>
+function show(id){
+document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+document.getElementById(id).classList.add('active');
+window.scrollTo(0,0);
+}
+function order(product){
+window.open('https://wa.me/27711234567?text='+encodeURIComponent('Hi Kasi Kicks! I want to order: '+product),'_blank');
+}
+function sendWA(){
+let n=document.getElementById('name').value;
+let s=document.getElementById('size').value;
+let m=document.getElementById('msg').value;
+window.open('https://wa.me/27711234567?text='+encodeURIComponent('Hi Kasi Kicks! Name: '+n+' | Size: '+s+' | I want: '+m),'_blank');
+}
+</script>
+</body>
+</html>
